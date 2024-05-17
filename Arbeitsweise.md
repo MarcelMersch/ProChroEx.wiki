@@ -1,4 +1,4 @@
-Für das Projekt ProChroEx wird GitHub als Verwaltungswerkzeug verwendet.
+Für das Projekt ProChroEx wird GitHub als Versionsverwaltung und Projektmanagement-Tool verwendet.
 
 Beide Bearbeiter (Marcel und Yannick) haben dieselben Rechte auf dem Repository.
 
