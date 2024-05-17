@@ -12,4 +12,5 @@ Anforderungen ProChroEx:
     - Nutzungsdauer von Websiten
 
 - Möglichkeit ProChroEx auf mehreren Endgeräten gleichzeitig zu nutzen
+- Persnonalisierung des Plug-Ins
 
