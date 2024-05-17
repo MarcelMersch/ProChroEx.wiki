@@ -10,6 +10,7 @@ Anforderungen ProChroEx:
 - Dashboard mit Nutzerdaten
     - Nutzungsdauer von Chrome
     - Nutzungsdauer von Websiten
+    - ToDo Liste
 
 - Möglichkeit ProChroEx auf mehreren Endgeräten gleichzeitig zu nutzen
 - Persnonalisierung des Plug-Ins
