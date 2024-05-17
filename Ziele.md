@@ -1,4 +1,4 @@
-Ziel ist, mit ProChroEx eine Chrome Extension zu entwerfen, welche die UX des Nutzers bei verwenden von Chromo verbessern soll.
+Ziel ist, mit ProChroEx eine Chrome Extension zu entwerfen, welche den Nutzer dabei unterstützt, Chrome besser zu nutzen und effizienter zu arbeiten.
 
 Anforderungen ProChroEx:
 
