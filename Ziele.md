@@ -8,8 +8,8 @@ Anforderungen ProChroEx:
     - Fokus-Mode: eine ein- und ausschaltbare Funktion, welche Werbung und der Konzentration hinderliche Pop-Ups blockieren soll.
 
 - Dashboard mit Nutzerdaten
-    -Nutzungsdauer von Chrome
-    -Nutzungsdauer von Websiten
+    - Nutzungsdauer von Chrome
+    - Nutzungsdauer von Websiten
 
--Möglichkeit ProChroEx auf mehreren Endgeräten gleichzeitig zu nutzen
+- Möglichkeit ProChroEx auf mehreren Endgeräten gleichzeitig zu nutzen
 
