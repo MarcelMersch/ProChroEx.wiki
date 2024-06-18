@@ -4,8 +4,10 @@ Anforderungen ProChroEx:
 
 - Pop-Up Fenster mit verschiedenen Funktionen
     - Pomodoro-Timer
-    - Hydration-Timer mit Reminder
-    - Fokus-Mode: eine ein- und ausschaltbare Funktion, welche Werbung und der Konzentration hinderliche Pop-Ups blockieren soll.
+    - Hydration-Timer mit Alert
+    - Fokus-Mode: eine ein- und ausschaltbare Funktion, welche (vorerst nur) bei YouTube vorgeschlagene Videos ausblendet und lediglich die Suchleiste anzeigt.
+    - Ad Blocker, der kleine Werbefenster auf Websites ausblendet
+
 
 - Dashboard mit Nutzerdaten
     - Nutzungsdauer von Chrome
