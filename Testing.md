@@ -7,4 +7,7 @@ Dafür wird die Testbibliothek Puppeteer für node.js verwendet.
 Die Testdatei heißt: wetter.test.js .
 
 
+Regressionstest:
+
+
 
